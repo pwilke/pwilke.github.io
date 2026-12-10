@@ -1669,22 +1669,21 @@
 
 - name: ITP
   description: Interactive Theorem Proving
-  year: 2026
-  date: "Jul 26-29, 2026"
+  year: 2027
+  date: TBA
   link: https://itp-conference.github.io/
-  deadline: ["2026-02-19 23:59"]
-  comment: Abstract registration Feb. 12
+  deadline: ["TBA"]
   timezone: Etc/GMT+12
-  place: Lisbon, Portugal
+  place: TBA
   tags: [FORMAL, CONF, CORE-B]
 
 - name: CAV
   description:  International Conference on Computer Aided Verification
-  link: http://conferences.i-cav.org/2026/
-  date: "July 26-29, 2026"
-  year: 2026
-  deadline: ["2026-01-28 23:59"]
-  place: Lisbon, Portugal
+  link: https://conferences.i-cav.org/2027/
+  date: "July 19-23, 2027"
+  year: 2027
+  deadline: ["2027-01-20 23:59"]
+  place: Amsterdam, The Netherlands
   tags: [FORMAL, CONF, ASTAR]
 
 - name: EuroSys
@@ -1711,21 +1710,22 @@
   tags: [SYS, SEC, CONF, FORMAL, ASTAR]
 
 - name: APLAS
-  year: 2026
+  year: 2027
   description: Asian Symposium on Programming Languages and Systems
-  link: https://conf.researchr.org/home/aplas-2026
-  date: "Dec 1-5, 2026"
-  place: Hong Kong
-  deadline: ["2026-06-22 23:59"]
+  link: https://conf.researchr.org/series/aplas
+  date: TBA
+  place: TBA
+  deadline: ["TBA"]
   tags: [FORMAL, SYS, CONF, CORE-B]
 
 - name: PLDI
-  year: 2026
+  year: 2027
   description: ACM SIGPLAN Conference on Programming Language Design and Implementation
-  link: https://pldi26.sigplan.org/
-  date: "June 15-19, 2026"
-  place: Boulder, Colorado, USA
-  deadline: ["2025-11-13 23:59"]
+  link: https://pldi27.sigplan.org/
+  date: "June 5-11, 2027"
+  place: Atlanta, Georgia, USA
+  deadline: ["2026-11-12 23:59"]
+  comment: Part of FCRC 2027
   tags: [FORMAL, SYS, CONF, ASTAR]
 
 - name: CPP
@@ -1769,12 +1769,12 @@
   tags: [CONF, FORMAL, OTHERS]
 
 - name: ICFP
-  year: 2026
-  link: https://icfp26.sigplan.org/
+  year: 2027
+  link: https://icfp27.sigplan.org/
   description: International Conference on Functional Programming
-  place: "Indianapolis, United States"
-  deadline: ["2026-02-19 23:59"]
-  date: "Aug 24-29, 2026"
+  place: "Nijmegen, The Netherlands"
+  deadline: ["2027-02-25 23:59"]
+  date: "Sep 26-Oct 1, 2027"
   tags: [CONF, FORMAL, CORE-A]
 
 - name: SPLASH
@@ -1800,24 +1800,23 @@
   tags: [CONF, FORMAL, CORE-A]
 
 - name: SOSP
-  year: 2026
-  link: https://sigops.org/s/conferences/sosp/2026/
+  year: 2027
+  link: https://sigops.org/s/conferences/sosp/
   description: "Symposium on Operating Systems Principles"
-  date: "Sep 29-Oct 2, 2026"
-  place: "Prague, Czechia"
-  deadline:
-    - "2026-04-01 23:59"
+  date: TBA
+  place: TBA
+  deadline: ["TBA"]
   tags: [CONF, FORMAL, SYS, ASTAR]
 
 - name: Middleware
   description: ACM/IFIP International Middleware Conference
-  year: 2026
-  link: https://middleware-conf.github.io/2026/
+  year: 2027
+  link: https://middleware-conf.github.io/2027/
   dblp: https://dblp.org/db/conf/middleware/index.html
-  deadline: ["2026-06-05 23:59"]
-  comment: Abstract registration required by May 29, 2026.
-  date: December 14-18
-  place: Tarragona, Spain
+  deadline: ["2026-12-04 23:59", "2027-06-04 23:59"]
+  comment: Abstract registration required one week before each deadline (Nov 27, 2026 / May 28, 2027).
+  date: December 13-17
+  place: Kyoto, Japan
   tags: [SYS, CONF, CORE-A]
 
 - name: NSDI
